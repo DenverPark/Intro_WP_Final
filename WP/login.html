@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <title>Log In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Intel+One+Mono&family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+  </head>
+
+  <body>
+    <div id="entire">
+
+      <header>
+        <p id="logo">Denver Broncos</p>
+
+        <nav id="gnb">
+          <a href="about.html" class="menulink">About</a>
+          <a href="members.html" class="menulink">Athletes</a>
+          <a href="login.html" class="menulink">Log In</a>
+        </nav>
+      </header>
+
+      <div id="backbox">
+        <a href="index.html" id="backbtn">↩ Back</a>
+      </div>
+
+      <section id="loginbox">
+        <p id="adminlabel">Admin Sign In</p>
+        <!-- <h1 id="logintitle">로그인이 필요합니다.</h1>
+        <p id="loginsub">.</p> -->
+
+        <div id="loginarea">
+          <label for="useremail" class="fieldlabel">ID / Email</label>
+          <input type="text" id="useremail" class="fieldinput" placeholder="johndoe@gmail.com">
+
+          <label for="userpw" class="fieldlabel">Password</label>
+          <input type="password" id="userpw" class="fieldinput" placeholder="••••••••••••">
+
+          <button type="button" id="signinbtn">로그인</button>
+        </div>
+      </section>
+
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+
+</html>

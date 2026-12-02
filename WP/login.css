@@ -1,0 +1,373 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+  font-family: 'Inter', sans-serif;
+}
+
+#entire {
+  width: 1920px;
+  min-height: 1080px;
+  margin: 0 auto;
+  padding: 60px 80px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 70px;
+  line-height: 130%;
+  letter-spacing: 0;
+  color: #9c9c9c;
+  text-decoration: none;
+}
+
+#gnb {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.menulink {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 40px;
+  line-height: 100%;
+  color: #9c9c9c;
+  text-decoration: none;
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+}
+
+.menulink:hover {
+  border-bottom: 1px solid #9c9c9c;
+}
+
+#hero {
+  margin-top: 80px;
+  margin-bottom: 60px;
+}
+
+#mainphrase {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 150px;
+  line-height: 130%;
+  color: #ffffff;
+}
+
+#bottombox {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+#mainphoto {
+  width: 960px;
+  height: 430px;
+  object-fit: cover;
+  background-color: #111111;
+}
+
+/* About them 페이지 스타일 */
+#aboutbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+  margin-bottom: auto;
+  padding: 0 40px;
+}
+
+#aboutleft {
+  width: 1050px;
+}
+
+#abouttitle {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 100%;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  margin-bottom: 60px;
+}
+
+#aboutlist {
+  list-style-type: disc;
+  padding-left: 50px;
+}
+
+.aboutitem {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #9c9a9a;
+  margin-bottom: 45px;
+}
+
+#aboutright {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#aboutphoto {
+  width: 550px;
+  height: 260px;
+  object-fit: contain;
+}
+
+#bottomarrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  cursor: pointer;
+}
+
+#upicon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  border-top: 3px solid #ffffff;
+  border-left: 3px solid #ffffff;
+  transform: rotate(45deg);
+}
+
+/* Athlete 1 (members) 페이지 스타일 */
+#memberbox {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: auto;
+  margin-bottom: auto;
+  padding: 60px 0;
+}
+
+.membercard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 480px;
+}
+
+.avatarphoto {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #1a1a1a;
+  border: 2px solid #333333;
+  margin-bottom: 40px;
+}
+
+.membername {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 60px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.memberpos {
+  font-family: 'Intel One Mono', monospace;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 60px;
+  letter-spacing: 0;
+  color: #ffffff;
+}
+
+/* 선수 상세 페이지 (bonix.html) 스타일 */
+#backbox {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  padding-left: 40px;
+}
+
+#backbtn {
+  font-family: 'Inter', sans-serif;
+  font-weight: 200;
+  font-size: 40px;
+  line-height: 60px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+#detailbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  margin-bottom: auto;
+}
+
+#playerleft {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 420px;
+}
+
+#playerleft .avatarphoto {
+  margin-top: 35px;
+  margin-bottom: 0;
+}
+
+#playerright {
+  width: 1180px;
+}
+
+#playerdesc {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 50px;
+  line-height: 80px;
+  letter-spacing: 0;
+  color: #9c9a9a;
+}
+
+#navbottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 80px;
+  padding: 0 40px;
+}
+
+.pagebtnbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.pagebtn {
+  display: inline-block;
+  padding: 15px 30px;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.pagebtn:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.pagename {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 22px;
+  color: #9c9a9a;
+}
+
+/* 로그인 페이지 (login.html) 스타일 */
+#loginbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: auto;
+}
+
+#adminlabel {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: #666666;
+  text-decoration: underline;
+  margin-bottom: 20px;
+}
+
+#logintitle {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 70px;
+  line-height: 100%;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+#loginsub {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 100%;
+  color: #464646;
+  margin-bottom: 60px;
+}
+
+#loginarea {
+  display: flex;
+  flex-direction: column;
+  width: 720px;
+}
+
+.fieldlabel {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 100%;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.fieldinput {
+  width: 100%;
+  height: 85px;
+  padding: 0 30px;
+  background-color: rgba(70, 70, 70, 0.9);
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 36px;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 40px;
+  outline: none;
+}
+
+.fieldinput::placeholder {
+  color: #9c9c9c;
+}
+
+#signinbtn {
+  align-self: center;
+  margin-top: 20px;
+  padding: 18px 50px;
+  background-color: #a35e47;
+  border: none;
+  border-radius: 15px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: normal;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  cursor: pointer;
+}
